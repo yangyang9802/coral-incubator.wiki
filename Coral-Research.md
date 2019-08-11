@@ -17,5 +17,11 @@ Links：[香港水质图示例](https://cd.epic.epd.gov.hk/EPICDI/beach/requestr
 
 
 ***
+示例图1，2017年香港大鹏湾水质-盐度 
+![香港大鹏湾盐度](https://github.com/yangyang9802/coral-incubator/blob/master/%E7%A4%BA%E4%BE%8B%E5%9B%BE-%E9%A6%99%E6%B8%AF%E6%B0%B4%E8%B4%A8-%E7%9B%90%E5%BA%A6.png?raw=true)
+
+示例图1，2017年香港大鹏湾水质-pH值
+![香港大鹏湾水质-ph](https://github.com/yangyang9802/coral-incubator/blob/master/%E7%A4%BA%E4%BE%8B%E5%9B%BE-%E9%A6%99%E6%B8%AF%E6%B0%B4%E8%B4%A8%20pH%202017.png?raw=true)
+***
 
 
